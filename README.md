@@ -39,8 +39,8 @@ Please follow these steps to set up and run the project on your local machine.
 First, clone this repository to your local machine using Git.
 
 ```bash
-git clone https://github.com/najmul80/laravel-animated-auth-dashboard
-cd laravel-animated-auth-dashboard
+git clone https://github.com/najmul80/animated-auth-system
+cd animated-auth-system
 ```
 
 ### 2. Install Dependencies
